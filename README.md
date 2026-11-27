@@ -1,16 +1,24 @@
-## Hi there 👋
+Hey there! 👋 I'm Shubhani
 
-<!--
-**ShubhaniThapa-tech/ShubhaniThapa-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Student | AI & ML
 
-Here are some ideas to get you started:
+### 💫 About Me
+- 🌱 Currently learning Python and Java.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 💻 Exploring Data Structures and Algorithms.
+- 🚀 Building my programming and problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Languages
+- Python 🐍
+- Java ☕
+
+### 🎯 My Goals
+- Build interesting projects.
+- Improve my coding skills.
+- Explore AI and Machine Learning.
+- Learn and grow in the tech community.
+
+### 🤝 Let's Connect
+Always open to learning, collaborating and connecting with fellow tech enthusiasts!
+
+Thanks for visiting my profile! 💗
